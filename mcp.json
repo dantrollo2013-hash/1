@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dolphin": {
+      "url": "http://127.0.0.1:28771/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:DOLPHIN_MCP_TOKEN}"
+      }
+    }
+  }
+}

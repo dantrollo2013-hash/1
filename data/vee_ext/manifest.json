@@ -1,0 +1,92 @@
+{
+"update_url": "https://clients2.google.com/service/update2/crx",
+
+  "manifest_version": 3,
+  "name": "__MSG_app_name_chrome__",
+  "description": "__MSG_app_description__",
+  "version": "6.0.1",
+  "default_locale": "en",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "64": "icons/64.png",
+    "128": "icons/128.png"
+  },
+  "homepage_url": "https://veepn.com/",
+  "minimum_chrome_version": "109",
+  "background": {
+    "service_worker": "service-worker-loader.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "__MSG_app_name_chrome__",
+    "default_popup": "src/popup/popup.html",
+    "default_icon": {
+      "16": "icons/16-grey.png",
+      "32": "icons/32-grey.png",
+      "48": "icons/48-grey.png",
+      "64": "icons/64-grey.png",
+      "128": "icons/128-grey.png"
+    }
+  },
+  "permissions": [
+    "storage",
+    "proxy",
+    "tabs",
+    "cookies",
+    "notifications",
+    "webRequest",
+    "webRequestAuthProvider",
+    "privacy",
+    "management"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "assets/page.tsx-loader-DzQzYgk4.js"
+      ],
+      "matches": [
+        "https://*/*"
+      ],
+      "exclude_matches": [
+        "https://*.veepn.com/*"
+      ]
+    }
+  ],
+  "externally_connectable": {
+    "matches": [
+      "https://order.veepn.com/*"
+    ]
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "https://*/*"
+      ],
+      "resources": [
+        "assets/crown-BzvlK1DR.svg",
+        "assets/gauge-UrHrWXcI.svg",
+        "assets/plug-8XVZWfBv.svg",
+        "assets/x-close-BEniuv0u.svg",
+        "assets/rolldown-runtime-XKyaHtl9.js",
+        "assets/message.types-CX308kIX.js",
+        "assets/webextension-polyfill-Ba7mCt0T.js",
+        "assets/preload-helper-DygEbaNj.js",
+        "assets/mount-slPnt1n7.js",
+        "assets/mount-CDZijirX.js",
+        "assets/onlyTrusted-BiYV6JAa.js",
+        "assets/jsx-runtime-C1iE8mnY.js",
+        "assets/src-content-scripts-page.tsx-DUFm_78j.js",
+        "assets/resolveRateUsStoreRoute-BZsydb5V.js"
+      ],
+      "use_dynamic_url": false
+    }
+  ]
+}

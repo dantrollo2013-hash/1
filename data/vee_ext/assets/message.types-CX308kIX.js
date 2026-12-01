@@ -1,0 +1,1 @@
+function e(){}function t(e){return typeof e==`object`&&!!e&&`type`in e&&typeof e.type==`string`}export{e as n,t};

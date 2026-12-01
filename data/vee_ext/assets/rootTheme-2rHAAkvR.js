@@ -1,0 +1,1 @@
+var e=`veepn-color-theme`,t=e=>e===`light`||e===`dark`,n=()=>document.documentElement,r=()=>{try{return window.localStorage}catch{return null}};function i(i,a=n(),o=r()){t(i)?a.dataset.theme=i:delete a.dataset.theme;try{t(i)?o?.setItem(e,i):o?.removeItem(e)}catch{}}function a(i=n(),a=r()){try{let n=a?.getItem(e);t(n)&&(i.dataset.theme=n)}catch{}}export{i as n,a as t};

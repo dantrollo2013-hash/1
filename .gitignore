@@ -1,0 +1,8 @@
+.venv/
+.venv_off/
+logs/
+logs_off/
+data/photos/
+data/photos_off/
+config.yaml
+data/dmcp.token

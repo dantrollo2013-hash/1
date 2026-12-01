@@ -1,0 +1,1 @@
+var e=new Set([`chromewebstore.google.com`,`chrome.google.com`]);function t(e){try{return new URL(e).hostname}catch{return``}}function n(e){let n=t(e);return n===`trustpilot.com`||n.endsWith(`.trustpilot.com`)}function r(r,i){if(n(r))return`trustpilot`;let a=t(r);return i===`chrome`&&e.has(a)?`store_instruction`:`store_direct`}export{r as n,n as t};
